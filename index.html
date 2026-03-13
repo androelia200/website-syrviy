@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> SMART RESCUE Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="main-header">
+            <div class="logo">SMART RESCUE CENTER</div>
+            <div class="status-bar">
+                <span class="incident-tag">🚨EMERGENCY ALERT</span>
+                <span class="timer">00:08</span>
+            </div>
+        </header>
+
+        <main class="grid-layout">
+            <section class="cameras-side">
+                <div class="cam-box">
+                    <span class="cam-label">CAM 1</span>
+                    <img src="(1).jpg" alt="كاميرا 1">
+                    <div class="target-box"></div>
+                </div>
+                <div class="cam-box">
+                    <span class="cam-label">CAM 2</span>
+                    <img src="2.jpg" alt="كاميرا 2">
+                </div>
+                <div class="cam-box">
+                    <span class="cam-label">CAM 3</span>
+                    <img src="3.jpg" alt="كاميرا 3">
+                </div>
+            </section>
+
+            <section class="alert-center">
+                <div class="emergency-card" id="mainAlert">
+                    <div class="alert-icon">⚠️</div>
+                    <h2>EMERGENCY ALERT!</h2>
+                    <p class="subject">PERSON IN DISTRESS!</p>
+                    <p class="location-text">LOCATION: LANE B - SOUTH SIDE</p>
+                    <button class="action-btn">!! ACT NOW! !!</button>
+                </div>
+            </section>
+
+            <section class="map-side">
+                <h3>POOL AREA MAP</h3>
+                <div class="pool-map">
+                    <div class="lane">A</div>
+                    <div class="lane">B</div>
+                    <div class="lane">C</div>
+                    <div class="danger-marker" style="top:50%; left:60%;">DANGER!</div>
+                    <div class="rescuer-marker" id="rescueIcon"></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="controls-bar">
+            <button class="ctrl-btn alert" onclick="triggerAlarm()">ALERT RESCUER</button>
+            <button class="ctrl-btn drone" onclick="sendDrone()">SEND DRONE</button>
+            <button class="ctrl-btn buoy" onclick="dropBuoy()">LAUNCH SOS BUOY</button>
+            <button class="ctrl-btn guide" onclick="sendRescue()">GUIDE TO LOCATION</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
